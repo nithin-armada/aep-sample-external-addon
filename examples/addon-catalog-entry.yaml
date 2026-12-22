@@ -1,0 +1,8 @@
+# Add under "catalog:" in galleon-platform-apps/platform-releases/addon-catalog.yaml
+  aep-sample-addon:
+    source: external
+    repoURL: https://nithin-armada.github.io/aep-sample-external-addon
+    chart: aep-sample-addon
+    phase: 3
+    defaultNamespace: aep-sample-addon
+    inProfiles: [galleon]

@@ -1,0 +1,6 @@
+apiVersion: v2
+name: aep-sample-addon
+description: Minimal web server chart for testing the AEP external add-on flow
+type: application
+version: 0.2.0
+appVersion: "1.27"

@@ -1,0 +1,14 @@
+# Copy to <galleon repo>/platform-addons/external/aep-sample-addon.yaml
+component: aep-sample-addon
+syncWave: '3'
+project: platform-addons
+useYamlFile: false
+repoURL: https://nithin-armada.github.io/aep-sample-external-addon
+version: 0.1.0
+ChartName: aep-sample-addon
+autoSync: true
+namespace: aep-sample-addon
+release: aep-sample-addon
+useHelmRepo: true
+valuesObject:
+  message: "Hello from AEP"

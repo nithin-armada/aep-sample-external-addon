@@ -1,0 +1,5 @@
+# Add under "addons:" in galleon-platform-apps/platform-releases/next.yaml
+  aep-sample-addon:
+    version: "0.1.0"
+    platformImpact: patch
+    release_notes: 'Sample external add-on for testing'
