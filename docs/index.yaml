@@ -3,7 +3,17 @@ entries:
   aep-sample-addon:
   - apiVersion: v2
     appVersion: "1.27"
-    created: "2026-12-22T14:37:39.6960533+05:30"
+    created: "2026-12-22T14:41:52.0413533+05:30"
+    description: Minimal web server chart for testing the AEP external add-on flow
+    digest: 312ffdabb12ffe0c3e2a55b7dea2002bd2581b24a8f1d25c64a597a8947b4875
+    name: aep-sample-addon
+    type: application
+    urls:
+    - https://nithin-armada.github.io/aep-sample-external-addon/aep-sample-addon-1.0.0.tgz
+    version: 1.0.0
+  - apiVersion: v2
+    appVersion: "1.27"
+    created: "2026-12-22T14:41:52.0408294+05:30"
     description: Minimal web server chart for testing the AEP external add-on flow
     digest: 32cea8ddf34296f225a12105ce052c8921b2c37159c89cd5506b4665533bdc49
     name: aep-sample-addon
@@ -13,7 +23,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: "1.27"
-    created: "2026-12-22T14:37:39.6943604+05:30"
+    created: "2026-12-22T14:41:52.0402945+05:30"
     description: Minimal web server chart for testing the AEP external add-on flow
     digest: bca96955ae2cd069c65a872117a461be10de88a534ce2300ab74cbccdbbb9427
     name: aep-sample-addon
@@ -21,4 +31,4 @@ entries:
     urls:
     - https://nithin-armada.github.io/aep-sample-external-addon/aep-sample-addon-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-22T14:37:39.6919832+05:30"
+generated: "2026-12-22T14:41:52.039677+05:30"

@@ -3,7 +3,7 @@
 A minimal Helm chart, published as a Helm repository, for testing AEP external add-ons.
 
 - Chart: `aep-sample-addon` (nginx serving a one-line page)
-- Versions: `0.1.0` and `0.2.0`, so an upgrade can be tested
+- Versions: `0.1.0`, `0.2.0` and `1.0.0`, so an upgrade can be tested
 - Helm repo: https://nithin-armada.github.io/aep-sample-external-addon (GitHub Pages, served from `main` `/docs`)
 
 ## Use
